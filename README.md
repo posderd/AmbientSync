@@ -2,7 +2,7 @@
   <img src="assets/ambientsync_logo.png" alt="AmbientSync" width="96" height="96" />
   <h1>AmbientSync</h1>
   <p><strong>Real-time screen-reactive RGB keyboard lighting for Windows 10 &amp; 11.</strong><br />
-  No vendor bloat. No background circus. Just 60 Hz screen sync.</p>
+  </p>
 
   <p>
     <a href="https://github.com/posderd/AmbientSync/releases/latest"><img src="https://img.shields.io/github/v/release/posderd/AmbientSync?style=flat-square&color=E5A43B&labelColor=18191E" alt="Latest Release" /></a>
