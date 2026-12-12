@@ -5,16 +5,10 @@
   No vendor bloat. No background circus. Just 60 Hz screen sync.</p>
 
   <p>
-    <a href="https://github.com/posderd/AmbientSync/releases/latest">
-      <img src="https://img.shields.io/github/v/release/posderd/AmbientSync?style=flat-square&color=E5A43B&labelColor=18191E" alt="Latest Release" />
-    </a>
-    <a href="https://github.com/posderd/AmbientSync/releases">
-      <img src="https://img.shields.io/github/downloads/posderd/AmbientSync/total?style=flat-square&color=36D399&labelColor=18191E" alt="Total Downloads" />
-    </a>
+    <a href="https://github.com/posderd/AmbientSync/releases/latest"><img src="https://img.shields.io/github/v/release/posderd/AmbientSync?style=flat-square&color=E5A43B&labelColor=18191E" alt="Latest Release" /></a>
+    <a href="https://github.com/posderd/AmbientSync/releases"><img src="https://img.shields.io/github/downloads/posderd/AmbientSync/total?style=flat-square&color=36D399&labelColor=18191E" alt="Total Downloads" /></a>
     <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-38BDF8?style=flat-square&labelColor=18191E" alt="Windows 10/11 x64" />
-    <a href="LICENSE">
-      <img src="https://img.shields.io/github/license/posderd/AmbientSync?style=flat-square&color=8B949E&labelColor=18191E" alt="MIT License" />
-    </a>
+    <a href="LICENSE"><img src="https://img.shields.io/github/license/posderd/AmbientSync?style=flat-square&color=8B949E&labelColor=18191E" alt="MIT License" /></a>
   </p>
 
   <p>
